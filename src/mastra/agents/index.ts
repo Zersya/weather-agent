@@ -1,10 +1,9 @@
 import { Agent } from '@mastra/core/agent';
 import { weatherTool } from '../tools';
 import { scorers } from '../scorers';
-import { LibSQLStore } from '@mastra/libsql';
 import { Memory } from '@mastra/memory';
+import { videoStoryboardAgent } from './videoStoryboardAgent';
 
-// Initialize memory with LibSQLStore for persistence using default storage
 const memory = new Memory();
 
 export const weatherAgent = new Agent({
@@ -51,3 +50,5 @@ export const weatherAgent = new Agent({
     },
   },
 });
+
+export { videoStoryboardAgent };

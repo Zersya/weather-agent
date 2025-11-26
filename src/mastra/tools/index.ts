@@ -1,5 +1,9 @@
 import { createTool } from '@mastra/core/tools';
 import { z } from 'zod';
+import { exaTrendingTool } from './exaTrending';
+import { paxelsVideoSearchTool } from './paxelsVideoSearch';
+import { videoRenderTool } from './videoRender';
+import { youtubeSearchTool } from './youtubeSearch';
 
 interface GeocodingResponse {
   results: {
@@ -100,3 +104,5 @@ function getWeatherCondition(code: number): string {
   };
   return conditions[code] || 'Unknown';
 }
+
+export { exaTrendingTool, paxelsVideoSearchTool, videoRenderTool, youtubeSearchTool };
